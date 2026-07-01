@@ -111,6 +111,24 @@
       "updated_at": "2026-07-01",
       "last_checked_at": null,
       "last_upstream_commit": null
+    },
+    {
+      "name": "find-skills",
+      "type": "external",
+      "path": "external/find-skills",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "source": {
+        "kind": "github",
+        "repo": "vercel-labs/skills",
+        "url": "https://github.com/vercel-labs/skills/tree/main/skills/find-skills",
+        "path": "skills/find-skills",
+        "ref": "main"
+      },
+      "created_at": "2026-07-01",
+      "installed_at": "2026-07-01",
+      "updated_at": "2026-07-01",
+      "last_checked_at": "2026-07-01",
+      "last_upstream_commit": null
     }
   ]
 }
