@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="700" viewBox="0 0 1180 700" role="img" aria-labelledby="title desc">
+  <title id="title">SkillHub mechanism</title>
+  <desc id="desc">A diagram showing SkillHub as the local source of skills, GitHub as the remote sync target, and local projects linking back to SkillHub.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 2; rx: 14; }
+      .hub { fill: #ecfeff; stroke: #0891b2; stroke-width: 3; rx: 16; }
+      .folder { fill: #fef3c7; stroke: #d97706; stroke-width: 2; rx: 10; }
+      .project { fill: #f0fdf4; stroke: #16a34a; stroke-width: 2; rx: 12; }
+      .cloud { fill: #eff6ff; stroke: #2563eb; stroke-width: 2; rx: 14; }
+      .note { fill: #fff7ed; stroke: #ea580c; stroke-width: 2; rx: 10; }
+      .title { font-family: Arial, sans-serif; font-size: 30px; font-weight: 700; fill: #0f172a; }
+      .h2 { font-family: Arial, sans-serif; font-size: 21px; font-weight: 700; fill: #0f172a; }
+      .text { font-family: Arial, sans-serif; font-size: 17px; fill: #334155; }
+      .small { font-family: Arial, sans-serif; font-size: 14px; fill: #475569; }
+      .mono { font-family: Consolas, monospace; font-size: 14px; fill: #334155; }
+      .arrow { stroke: #334155; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .arrowBlue { stroke: #2563eb; stroke-width: 2.5; fill: none; marker-end: url(#arrowBlue); }
+      .dash { stroke: #64748b; stroke-width: 2.5; stroke-dasharray: 8 7; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1180" height="700"/>
+  <text class="title" x="40" y="54">SkillHub 机制</text>
+  <text class="text" x="40" y="84">Skill 原件集中保存在 SkillHub；多端通过 GitHub 同步；使用项目只建立本机链接。</text>
+
+  <rect class="cloud" x="420" y="116" width="340" height="112"/>
+  <text class="h2" x="470" y="158">GitHub 私有仓库</text>
+  <text class="small" x="470" y="188">保存 SkillHub 内容，用于多设备同步</text>
+  <text class="small" x="470" y="210">commit / push 前必须确认</text>
+
+  <rect class="hub" x="315" y="295" width="550" height="265"/>
+  <text class="h2" x="355" y="335">本机 SkillHub</text>
+  <text class="mono" x="355" y="363">$SKILLHUB_HOME</text>
+
+  <rect class="folder" x="355" y="392" width="215" height="82"/>
+  <text class="h2" x="382" y="426">external/</text>
+  <text class="small" x="382" y="454">外部下载或导入的 Skills</text>
+
+  <rect class="folder" x="610" y="392" width="215" height="82"/>
+  <text class="h2" x="646" y="426">custom/</text>
+  <text class="small" x="646" y="454">用户自写的 Skills</text>
+
+  <rect class="panel" x="355" y="500" width="215" height="40"/>
+  <text class="mono" x="382" y="526">registry/skills.json</text>
+
+  <rect class="panel" x="610" y="500" width="215" height="40"/>
+  <text class="mono" x="650" y="526">AGENTS.md</text>
+
+  <rect class="project" x="60" y="365" width="225" height="150"/>
+  <text class="h2" x="91" y="405">使用项目 A</text>
+  <text class="mono" x="88" y="442">.agents/skills/x</text>
+  <text class="small" x="88" y="470">本机链接指向 SkillHub</text>
+  <text class="small" x="88" y="494">默认不提交链接</text>
+
+  <rect class="project" x="895" y="365" width="225" height="150"/>
+  <text class="h2" x="926" y="405">使用项目 B</text>
+  <text class="mono" x="923" y="442">.agents/skills/y</text>
+  <text class="small" x="923" y="470">本机链接指向 SkillHub</text>
+  <text class="small" x="923" y="494">默认不复制 Skill</text>
+
+  <rect class="note" x="345" y="600" width="490" height="62"/>
+  <text class="h2" x="375" y="630">Agent 执行原则</text>
+  <text class="small" x="375" y="652">不清楚就先问；联网、下载、commit、push 前必须确认。</text>
+
+  <path class="arrowBlue" d="M 590 228 L 590 295"/>
+  <path class="arrowBlue" d="M 625 295 L 625 228"/>
+  <text class="small" x="642" y="267">pull / push</text>
+
+  <path class="arrow" d="M 285 440 L 315 440"/>
+  <text class="small" x="258" y="425">链接</text>
+
+  <path class="arrow" d="M 895 440 L 865 440"/>
+  <text class="small" x="868" y="425">链接</text>
+
+  <path class="dash" d="M 590 560 L 590 600"/>
+</svg>

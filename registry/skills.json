@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "updated_at": null,
+  "schema": {
+    "skill": {
+      "name": "string: skill directory name, lowercase letters/digits/hyphens recommended",
+      "type": "external | custom",
+      "path": "string: relative path from SkillHub root, for example external/example-skill",
+      "description": "string | null: short summary, usually from SKILL.md frontmatter",
+      "source": {
+        "kind": "git | github | codex-curated | codex-experimental | local-author | manual | unknown",
+        "repo": "string | null: upstream repository, for example owner/repo or https://github.com/owner/repo.git",
+        "url": "string | null: source URL when available",
+        "path": "string | null: path inside upstream source",
+        "ref": "string | null: branch, tag, or commit ref"
+      },
+      "created_at": "string | null: ISO date YYYY-MM-DD",
+      "installed_at": "string | null: ISO date YYYY-MM-DD",
+      "updated_at": "string | null: ISO date YYYY-MM-DD",
+      "last_checked_at": "string | null: ISO date YYYY-MM-DD",
+      "last_upstream_commit": "string | null: upstream commit hash when known"
+    }
+  },
+  "skills": []
+}
