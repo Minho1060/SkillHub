@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Flow"
+  short_description: "Complete small-step coding workflow"
+  default_prompt: "Use $dev-flow to take this coding change through planning, implementation, testing, review, and delivery prep."

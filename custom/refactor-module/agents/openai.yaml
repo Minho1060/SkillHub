@@ -1,0 +1,4 @@
+interface:
+  display_name: "Refactor Module"
+  short_description: "Plan behavior-preserving refactors"
+  default_prompt: "Use $refactor-module to plan and execute a behavior-preserving refactor for this module."

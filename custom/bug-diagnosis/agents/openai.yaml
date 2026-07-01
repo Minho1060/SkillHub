@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Diagnosis"
+  short_description: "Diagnose bugs before code changes"
+  default_prompt: "Use $bug-diagnosis to analyze this bug, identify likely causes, and propose a fix plan before editing code."

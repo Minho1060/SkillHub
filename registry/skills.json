@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": null,
+  "updated_at": "2026-07-01",
   "schema": {
     "skill": {
       "name": "string: skill directory name, lowercase letters/digits/hyphens recommended",
@@ -21,5 +21,96 @@
       "last_upstream_commit": "string | null: upstream commit hash when known"
     }
   },
-  "skills": []
+  "skills": [
+    {
+      "name": "dev-flow",
+      "type": "custom",
+      "path": "custom/dev-flow",
+      "description": "End-to-end small-step software development workflow. Use when Codex is asked to handle a complete coding change from requirement breakdown through scoped implementation, testing, code review, and commit or PR preparation. Do not use for read-only project reconnaissance, standalone bug diagnosis, standalone refactor planning, or project documentation unless the user asks for a full development cycle.",
+      "source": {
+        "kind": "local-author",
+        "repo": null,
+        "url": null,
+        "path": null,
+        "ref": null
+      },
+      "created_at": "2026-07-01",
+      "installed_at": null,
+      "updated_at": "2026-07-01",
+      "last_checked_at": null,
+      "last_upstream_commit": null
+    },
+    {
+      "name": "project-recon",
+      "type": "custom",
+      "path": "custom/project-recon",
+      "description": "Read-only project understanding workflow. Use when Codex is asked to read, inspect, understand, onboard to, summarize, or map a software project or repository before making changes. Produces a project understanding report covering tech stack, directory structure, startup and test commands, core modules, and modification risks. Do not modify code.",
+      "source": {
+        "kind": "local-author",
+        "repo": null,
+        "url": null,
+        "path": null,
+        "ref": null
+      },
+      "created_at": "2026-07-01",
+      "installed_at": null,
+      "updated_at": "2026-07-01",
+      "last_checked_at": null,
+      "last_upstream_commit": null
+    },
+    {
+      "name": "bug-diagnosis",
+      "type": "custom",
+      "path": "custom/bug-diagnosis",
+      "description": "Bug triage and fix-planning workflow. Use when Codex is asked to investigate a bug, regression, error, broken behavior, reproduction steps, expected versus actual result, failing page, failing test, or root cause before code changes. Produces likely causes, files to inspect, a fix plan, and risk points before editing.",
+      "source": {
+        "kind": "local-author",
+        "repo": null,
+        "url": null,
+        "path": null,
+        "ref": null
+      },
+      "created_at": "2026-07-01",
+      "installed_at": null,
+      "updated_at": "2026-07-01",
+      "last_checked_at": null,
+      "last_upstream_commit": null
+    },
+    {
+      "name": "refactor-module",
+      "type": "custom",
+      "path": "custom/refactor-module",
+      "description": "Behavior-preserving module refactor workflow. Use when Codex is asked to refactor a specific module, component, service, utility, or code area to improve readability, reduce duplication, simplify structure, or isolate responsibilities while preserving current behavior, public APIs, dependencies, and user-visible flows.",
+      "source": {
+        "kind": "local-author",
+        "repo": null,
+        "url": null,
+        "path": null,
+        "ref": null
+      },
+      "created_at": "2026-07-01",
+      "installed_at": null,
+      "updated_at": "2026-07-01",
+      "last_checked_at": null,
+      "last_upstream_commit": null
+    },
+    {
+      "name": "project-docs-writer",
+      "type": "custom",
+      "path": "custom/project-docs-writer",
+      "description": "Project documentation writing workflow. Use when Codex is asked to create or update README, docs, onboarding notes, setup instructions, command references, environment variable documentation, directory explanations, development notes, or FAQ content for a software project. Must base documentation on repository files and not invent commands or configuration.",
+      "source": {
+        "kind": "local-author",
+        "repo": null,
+        "url": null,
+        "path": null,
+        "ref": null
+      },
+      "created_at": "2026-07-01",
+      "installed_at": null,
+      "updated_at": "2026-07-01",
+      "last_checked_at": null,
+      "last_upstream_commit": null
+    }
+  ]
 }
