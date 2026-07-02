@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-07-01",
+  "updated_at": "2026-07-02",
   "schema": {
     "skill": {
       "name": "string: skill directory name, lowercase letters/digits/hyphens recommended",
@@ -128,6 +128,42 @@
       "installed_at": "2026-07-01",
       "updated_at": "2026-07-01",
       "last_checked_at": "2026-07-01",
+      "last_upstream_commit": null
+    },
+    {
+      "name": "grill-me",
+      "type": "external",
+      "path": "external/grill-me",
+      "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\".",
+      "source": {
+        "kind": "github",
+        "repo": "RobMitt/grill-me-skill",
+        "url": "https://github.com/RobMitt/grill-me-skill",
+        "path": ".",
+        "ref": "main"
+      },
+      "created_at": "2026-07-02",
+      "installed_at": "2026-07-02",
+      "updated_at": "2026-07-02",
+      "last_checked_at": "2026-07-02",
+      "last_upstream_commit": null
+    },
+    {
+      "name": "caveman",
+      "type": "external",
+      "path": "external/caveman",
+      "description": "Ultra-compressed communication mode. Cuts token usage ~75% by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full, ultra, wenyan-lite, wenyan-full, wenyan-ultra.",
+      "source": {
+        "kind": "github",
+        "repo": "JuliusBrussee/caveman",
+        "url": "https://github.com/JuliusBrussee/caveman/tree/main/skills/caveman",
+        "path": "skills/caveman",
+        "ref": "main"
+      },
+      "created_at": "2026-07-02",
+      "installed_at": "2026-07-02",
+      "updated_at": "2026-07-02",
+      "last_checked_at": "2026-07-02",
       "last_upstream_commit": null
     }
   ]
