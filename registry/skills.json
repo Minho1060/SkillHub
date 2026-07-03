@@ -165,6 +165,24 @@
       "updated_at": "2026-07-02",
       "last_checked_at": "2026-07-02",
       "last_upstream_commit": null
+    },
+    {
+      "name": "daily-ai-radar",
+      "type": "custom",
+      "path": "custom/daily-ai-radar",
+      "description": "每日 AI 研究情报工作流。用于生成、配置、导出或投递 Daily AI Radar：AI 论文/模型/技术报告扫描、arXiv/Hugging Face/GitHub/实验室动态、builder 信号、X/Twitter builder 监控、播客趋势简报、双语 HTML slides、PDF，以及 Telegram/email delivery。生成当前报告时必须使用 live web search 或当前结构化 feed；支持文本和 slides 一致性检查、UTF-8/乱码检查、PDF 导出和双 artifact 投递。",
+      "source": {
+        "kind": "local-author",
+        "repo": null,
+        "url": null,
+        "path": null,
+        "ref": null
+      },
+      "created_at": "2026-07-02",
+      "installed_at": null,
+      "updated_at": "2026-07-03",
+      "last_checked_at": null,
+      "last_upstream_commit": null
     }
   ]
 }

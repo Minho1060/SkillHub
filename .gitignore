@@ -12,6 +12,7 @@ desktop.ini
 .cache/
 tmp/
 temp/
+.codex/
 
 __pycache__/
 .pytest_cache/
