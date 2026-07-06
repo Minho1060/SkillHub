@@ -167,6 +167,42 @@
       "last_upstream_commit": null
     },
     {
+      "name": "cyber-ppt",
+      "type": "external",
+      "path": "external/cyber-ppt",
+      "description": "当用户需要把 DOCX、PDF、TXT、XLSX、研究报告、业务材料或原始数据转成高密度、可编辑、咨询风格 PPTX 时使用；也适用于需要 SCR 论证、视觉风格探索、详细图表和渲染质检的 PPT。",
+      "source": {
+        "kind": "github",
+        "repo": "crazyykhllc-bit/CyberPPT",
+        "url": "https://github.com/crazyykhllc-bit/CyberPPT",
+        "path": ".",
+        "ref": "main"
+      },
+      "created_at": "2026-07-05",
+      "installed_at": "2026-07-05",
+      "updated_at": "2026-07-05",
+      "last_checked_at": "2026-07-05",
+      "last_upstream_commit": "c5fac1420bbe66b71af48d5257c54bbc2e52473a"
+    },
+    {
+      "name": "watch",
+      "type": "external",
+      "path": "external/watch",
+      "description": "Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or Whisper API fallback), and hands the result to Claude so it can answer questions about what's in the video.",
+      "source": {
+        "kind": "github",
+        "repo": "bradautomates/claude-video",
+        "url": "https://github.com/bradautomates/claude-video/tree/main/skills/watch",
+        "path": "skills/watch",
+        "ref": "main"
+      },
+      "created_at": "2026-07-05",
+      "installed_at": "2026-07-05",
+      "updated_at": "2026-07-05",
+      "last_checked_at": "2026-07-05",
+      "last_upstream_commit": "83da59fa78c3eee9e20f515fe75c438bb5166efd"
+    },
+    {
       "name": "daily-ai-radar",
       "type": "custom",
       "path": "custom/daily-ai-radar",
