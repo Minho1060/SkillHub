@@ -1,4 +1,0 @@
-interface:
-  display_name: "Project Recon"
-  short_description: "Read a project and map its risks"
-  default_prompt: "Use $project-recon to read this project and produce a concise project understanding report."

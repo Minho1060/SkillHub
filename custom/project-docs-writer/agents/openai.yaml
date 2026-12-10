@@ -1,4 +1,0 @@
-interface:
-  display_name: "Project Docs Writer"
-  short_description: "Write project docs from repository facts"
-  default_prompt: "Use $project-docs-writer to generate project documentation from the files in this repository."

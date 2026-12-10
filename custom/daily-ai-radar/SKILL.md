@@ -1,6 +1,6 @@
 ---
 name: daily-ai-radar
-description: Daily AI research and builder-signal workflow. Use when Codex needs to produce, configure, export, validate, or deliver a current Daily AI Radar report with papers, models, technical reports, arXiv/OpenReview/Hugging Face/GitHub/lab sources, builder X/Twitter signals, blogs, podcasts, Markdown, bilingual HTML slides, PDF, Telegram, or email. Current reports must use live web search and/or current structured feeds with primary-source links.
+description: Daily AI research and builder-signal workflow. Use when the agent needs to produce, configure, export, validate, or deliver a current Daily AI Radar report with papers, models, technical reports, arXiv/OpenReview/Hugging Face/GitHub/lab sources, builder X/Twitter signals, blogs, podcasts, Markdown, bilingual HTML slides, PDF, Telegram, or email. Current reports must use live web search and/or current structured feeds with primary-source links.
 ---
 
 # Daily AI Radar
