@@ -1,20 +1,297 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-20",
   "schema": {
     "skill": "required: name, type(external|custom), path, description, source{kind,repo?,url?,path?,ref?}, created_at, updated_at; optional: installed_at, last_checked_at, last_upstream_commit, forked_from{repo,url?,path?,ref?,commit?,forked_at}",
     "bundle": "required: name, description, skills[]"
   },
-  "bundles": [],
+  "bundles": [
+    {
+      "name": "pstack-core",
+      "description": "精选自 pstack 的 14 个轻量高频工程与沟通 Skills（含需求对齐、读懂代码、骨架设计与多方案竞技、修 Bug TDD、端到端验收闭环与技术写作去 AI 腔）。",
+      "skills": [
+        "in-your-own-words",
+        "reframe",
+        "sharpen",
+        "bro",
+        "how",
+        "why",
+        "teach",
+        "tdd",
+        "create-verification-skill",
+        "maintain-verification-skill",
+        "unslop",
+        "technical-writing",
+        "architect",
+        "arena"
+      ]
+    }
+  ],
   "skills": [
     {
       "name": "daily-ai-radar",
       "type": "custom",
       "path": "custom/daily-ai-radar",
       "description": "每日 AI 研究情报工作流。用于生成、配置、导出或投递 Daily AI Radar：AI 论文/模型/技术报告扫描、arXiv/Hugging Face/GitHub/实验室动态、builder 信号、X/Twitter builder 监控、播客趋势简报、双语 HTML slides、PDF，以及 Telegram/email delivery。生成当前报告时必须使用 live web search 或当前结构化 feed；支持文本和 slides 一致性检查、UTF-8/乱码检查、PDF 导出和双 artifact 投递。",
-      "source": { "kind": "local-author" },
+      "source": {
+        "kind": "local-author"
+      },
       "created_at": "2026-07-02",
       "updated_at": "2026-12-10"
+    },
+    {
+      "name": "in-your-own-words",
+      "type": "external",
+      "path": "external/in-your-own-words",
+      "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/in-your-own-words",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "reframe",
+      "type": "external",
+      "path": "external/reframe",
+      "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/reframe",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "sharpen",
+      "type": "external",
+      "path": "external/sharpen",
+      "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/sharpen",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "bro",
+      "type": "external",
+      "path": "external/bro",
+      "description": "Restate the last message in plain human language, with no jargon.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/bro",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "how",
+      "type": "custom",
+      "path": "custom/how",
+      "description": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation.",
+      "source": {
+        "kind": "local-author"
+      },
+      "forked_from": {
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/how",
+        "ref": "main",
+        "commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+        "forked_at": "2026-12-20"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "name": "why",
+      "type": "external",
+      "path": "external/why",
+      "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/why",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "teach",
+      "type": "custom",
+      "path": "custom/teach",
+      "description": "Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills and weaves what they find into one clear explanation. Use for 'teach me this', 'help me really understand X', 'explain this change or subsystem to me'.",
+      "source": {
+        "kind": "local-author"
+      },
+      "forked_from": {
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/teach",
+        "ref": "main",
+        "commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+        "forked_at": "2026-12-20"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20"
+    },
+    {
+      "name": "tdd",
+      "type": "external",
+      "path": "external/tdd",
+      "description": "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/tdd",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "create-verification-skill",
+      "type": "external",
+      "path": "external/create-verification-skill",
+      "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/create-verification-skill",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "maintain-verification-skill",
+      "type": "external",
+      "path": "external/maintain-verification-skill",
+      "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \"audit the verify skill\".",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/maintain-verification-skill",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "unslop",
+      "type": "external",
+      "path": "external/unslop",
+      "description": "Cut AI tells from any writing.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/unslop",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "technical-writing",
+      "type": "external",
+      "path": "external/technical-writing",
+      "description": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/technical-writing",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "architect",
+      "type": "external",
+      "path": "external/architect",
+      "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/architect",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
+    },
+    {
+      "name": "arena",
+      "type": "external",
+      "path": "external/arena",
+      "description": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape.",
+      "source": {
+        "kind": "github",
+        "repo": "backnotprop/pstack",
+        "url": "https://github.com/backnotprop/pstack",
+        "path": "skills/arena",
+        "ref": "main"
+      },
+      "created_at": "2026-12-20",
+      "updated_at": "2026-12-20",
+      "installed_at": "2026-12-20",
+      "last_checked_at": "2026-12-20",
+      "last_upstream_commit": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce"
     }
   ]
 }
